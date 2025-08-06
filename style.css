@@ -1,0 +1,35 @@
+.div{
+    display: flex; 
+    justify-content: space-evenly;
+}
+.div{
+    margin: 20px;
+}
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+.nd-cards{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+.rd-cards{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+.rth-cards{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:black;
+    color: aliceblue;
+    margin: 10px;
+
+}
